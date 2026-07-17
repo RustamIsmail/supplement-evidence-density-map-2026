@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata below."
+title: "Supplement Evidence Density Map 2026"
+type: dataset
+authors:
+  - name: "Healthy Aging Atlas Research Team"
+publisher: "Healthy Aging Atlas"
+year: 2026
+doi: "10.5281/zenodo.21412552"
+url: "https://healthyagingatlas.com/research/evidence-density-map-2026/"
+license: "CC-BY-4.0"
